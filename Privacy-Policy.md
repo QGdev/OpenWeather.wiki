@@ -1,5 +1,3 @@
-# Privacy policy
-
 *[Version française plus bas](#politique-de-confidentialité)*
 
 Last updated: September 27, 2026
