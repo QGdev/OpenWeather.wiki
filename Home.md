@@ -1,4 +1,5 @@
-![OpenWeather — free weather, no account, no tracking](art/feature-graphic.jpg)
+
+<img width="1024" height="500" alt="OpenWeather — free weather, no account, no tracking" src="https://github.com/user-attachments/assets/7cc4685d-61c1-4a99-a14f-a8827ddac697" />
 
 # OpenWeather
 Android weather application based on OpenWeatherMap APIs.
